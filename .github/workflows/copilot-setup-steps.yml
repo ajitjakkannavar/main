@@ -32,3 +32,38 @@ jobs:
     # Customize this step as needed
     - name: Build application
       run: npx run build
+name: "Copilot Setup Steps"
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+  pull_request:
+    paths:
+      - .github/workflows/copilot-setup-steps.yml
+
+jobs:
+  copilot-setup-steps:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: lts/*
+
+      - name: Install dependencies
+        working-directory: ./playwright-mcp-poc
+        run: npm ci
+
+      - name: Install Playwright Browsers
+        working-directory: ./playwright-mcp-poc
+        run: npx playwright install --with-deps
+
+
+
