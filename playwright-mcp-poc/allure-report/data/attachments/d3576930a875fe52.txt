@@ -1,0 +1,2 @@
+[2026-12-05T12:01:14.554Z] [login-security.spec] INFO: START: SEC_06: XSS injection in password
+[2026-12-05T12:01:30.353Z] [login-security.spec] INFO: PASSED: SEC_06: XSS injection in password

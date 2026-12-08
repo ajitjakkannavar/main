@@ -1,0 +1,2 @@
+[2026-12-05T12:01:32.495Z] [login.spec] INFO: START: NEG_01: Invalid username and invalid password
+[2026-12-05T12:01:48.094Z] [login.spec] INFO: PASSED: NEG_01: Invalid username and invalid password

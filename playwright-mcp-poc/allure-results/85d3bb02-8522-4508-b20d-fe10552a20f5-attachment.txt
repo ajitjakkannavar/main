@@ -1,0 +1,2 @@
+[2026-12-05T11:52:36.838Z] [login-security.spec] INFO: START: SEC_02: SQL comment injection in username
+[2026-12-05T11:52:39.780Z] [login-security.spec] INFO: PASSED: SEC_02: SQL comment injection in username

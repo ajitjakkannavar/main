@@ -1,0 +1,2 @@
+[2026-12-05T11:49:54.609Z] [login-security.spec] INFO: START: SEC_05: XSS injection in username
+[2026-12-05T11:49:57.377Z] [login-security.spec] INFO: PASSED: SEC_05: XSS injection in username

@@ -1,0 +1,2 @@
+[2026-12-05T11:52:33.439Z] [login-boundary.spec] INFO: START: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:52:36.571Z] [login-boundary.spec] INFO: PASSED: BND_04: Leading and trailing spaces in credentials

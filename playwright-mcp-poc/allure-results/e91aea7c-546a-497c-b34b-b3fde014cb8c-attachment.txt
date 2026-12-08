@@ -1,0 +1,2 @@
+[2026-12-05T11:49:27.626Z] [login-security.spec] INFO: START: SEC_04: SQL command injection string in username
+[2026-12-05T11:49:30.588Z] [login-security.spec] INFO: PASSED: SEC_04: SQL command injection string in username

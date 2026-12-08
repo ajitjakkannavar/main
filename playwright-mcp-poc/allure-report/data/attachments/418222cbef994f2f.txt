@@ -1,0 +1,2 @@
+[2026-12-05T11:52:36.827Z] [login-security.spec] INFO: START: SEC_01: Basic SQL injection in username
+[2026-12-05T11:52:39.674Z] [login-security.spec] INFO: PASSED: SEC_01: Basic SQL injection in username

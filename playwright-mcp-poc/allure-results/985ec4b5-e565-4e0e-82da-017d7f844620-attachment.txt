@@ -1,0 +1,2 @@
+[2026-12-05T15:12:46.757Z] [login.spec] INFO: START: NEG_03: Valid username with empty password
+[2026-12-05T15:13:03.011Z] [login.spec] INFO: PASSED: NEG_03: Valid username with empty password

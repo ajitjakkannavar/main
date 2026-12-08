@@ -1,0 +1,2 @@
+[2026-12-05T11:52:43.114Z] [login.spec] INFO: START: POS_01: Valid login with correct credentials
+[2026-12-05T11:52:45.974Z] [login.spec] INFO: PASSED: POS_01: Valid login with correct credentials

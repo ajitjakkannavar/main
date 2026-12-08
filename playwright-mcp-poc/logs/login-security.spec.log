@@ -1,0 +1,90 @@
+[2026-12-05T11:49:27.498Z] [login-security.spec] INFO: START: SEC_01: Basic SQL injection in username
+[2026-12-05T11:49:27.509Z] [login-security.spec] INFO: START: SEC_02: SQL comment injection in username
+[2026-12-05T11:49:27.538Z] [login-security.spec] INFO: START: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T11:49:27.626Z] [login-security.spec] INFO: START: SEC_04: SQL command injection string in username
+[2026-12-05T11:49:30.447Z] [login-security.spec] INFO: PASSED: SEC_02: SQL comment injection in username
+[2026-12-05T11:49:30.450Z] [login-security.spec] INFO: PASSED: SEC_01: Basic SQL injection in username
+[2026-12-05T11:49:30.588Z] [login-security.spec] INFO: PASSED: SEC_04: SQL command injection string in username
+[2026-12-05T11:49:30.593Z] [login-security.spec] INFO: PASSED: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T11:49:30.996Z] [login-security.spec] INFO: START: SEC_06: XSS injection in password
+[2026-12-05T11:49:30.996Z] [login-security.spec] INFO: START: SEC_07: Path traversal string in username
+[2026-12-05T11:49:30.997Z] [login-security.spec] INFO: START: SEC_08: Null character input in password
+[2026-12-05T11:49:30.997Z] [login-security.spec] INFO: START: SEC_05: XSS injection in username
+[2026-12-05T11:49:33.907Z] [login-security.spec] INFO: PASSED: SEC_07: Path traversal string in username
+[2026-12-05T11:49:33.911Z] [login-security.spec] INFO: PASSED: SEC_08: Null character input in password
+[2026-12-05T11:49:33.913Z] [login-security.spec] INFO: PASSED: SEC_06: XSS injection in password
+[2026-12-05T11:49:33.971Z] [login-security.spec] INFO: PASSED: SEC_05: XSS injection in username
+[2026-12-05T11:49:34.127Z] [login-security.spec] INFO: START: SEC_09: Extremely long password
+[2026-12-05T11:49:36.889Z] [login-security.spec] INFO: PASSED: SEC_09: Extremely long password
+[2026-12-05T11:49:51.515Z] [login-security.spec] INFO: START: SEC_01: Basic SQL injection in username
+[2026-12-05T11:49:51.540Z] [login-security.spec] INFO: START: SEC_02: SQL comment injection in username
+[2026-12-05T11:49:51.554Z] [login-security.spec] INFO: START: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T11:49:51.573Z] [login-security.spec] INFO: START: SEC_04: SQL command injection string in username
+[2026-12-05T11:49:54.247Z] [login-security.spec] INFO: PASSED: SEC_01: Basic SQL injection in username
+[2026-12-05T11:49:54.304Z] [login-security.spec] INFO: PASSED: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T11:49:54.488Z] [login-security.spec] INFO: PASSED: SEC_02: SQL comment injection in username
+[2026-12-05T11:49:54.497Z] [login-security.spec] INFO: PASSED: SEC_04: SQL command injection string in username
+[2026-12-05T11:49:54.609Z] [login-security.spec] INFO: START: SEC_05: XSS injection in username
+[2026-12-05T11:49:54.639Z] [login-security.spec] INFO: START: SEC_06: XSS injection in password
+[2026-12-05T11:49:54.769Z] [login-security.spec] INFO: START: SEC_07: Path traversal string in username
+[2026-12-05T11:49:54.785Z] [login-security.spec] INFO: START: SEC_08: Null character input in password
+[2026-12-05T11:49:57.377Z] [login-security.spec] INFO: PASSED: SEC_05: XSS injection in username
+[2026-12-05T11:49:57.431Z] [login-security.spec] INFO: PASSED: SEC_06: XSS injection in password
+[2026-12-05T11:49:57.540Z] [login-security.spec] INFO: PASSED: SEC_07: Path traversal string in username
+[2026-12-05T11:49:57.611Z] [login-security.spec] INFO: PASSED: SEC_08: Null character input in password
+[2026-12-05T11:49:57.661Z] [login-security.spec] INFO: START: SEC_09: Extremely long password
+[2026-12-05T11:50:01.771Z] [login-security.spec] INFO: PASSED: SEC_09: Extremely long password
+[2026-12-05T11:52:36.827Z] [login-security.spec] INFO: START: SEC_01: Basic SQL injection in username
+[2026-12-05T11:52:36.838Z] [login-security.spec] INFO: START: SEC_02: SQL comment injection in username
+[2026-12-05T11:52:36.864Z] [login-security.spec] INFO: START: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T11:52:36.866Z] [login-security.spec] INFO: START: SEC_04: SQL command injection string in username
+[2026-12-05T11:52:39.670Z] [login-security.spec] INFO: PASSED: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T11:52:39.674Z] [login-security.spec] INFO: PASSED: SEC_01: Basic SQL injection in username
+[2026-12-05T11:52:39.777Z] [login-security.spec] INFO: PASSED: SEC_04: SQL command injection string in username
+[2026-12-05T11:52:39.780Z] [login-security.spec] INFO: PASSED: SEC_02: SQL comment injection in username
+[2026-12-05T11:52:39.982Z] [login-security.spec] INFO: START: SEC_06: XSS injection in password
+[2026-12-05T11:52:39.984Z] [login-security.spec] INFO: START: SEC_05: XSS injection in username
+[2026-12-05T11:52:40.028Z] [login-security.spec] INFO: START: SEC_07: Path traversal string in username
+[2026-12-05T11:52:40.096Z] [login-security.spec] INFO: START: SEC_08: Null character input in password
+[2026-12-05T11:52:42.788Z] [login-security.spec] INFO: PASSED: SEC_05: XSS injection in username
+[2026-12-05T11:52:42.818Z] [login-security.spec] INFO: PASSED: SEC_07: Path traversal string in username
+[2026-12-05T11:52:42.884Z] [login-security.spec] INFO: PASSED: SEC_06: XSS injection in password
+[2026-12-05T11:52:42.955Z] [login-security.spec] INFO: PASSED: SEC_08: Null character input in password
+[2026-12-05T11:52:43.090Z] [login-security.spec] INFO: START: SEC_09: Extremely long password
+[2026-12-05T11:52:45.813Z] [login-security.spec] INFO: PASSED: SEC_09: Extremely long password
+[2026-12-05T12:00:57.872Z] [login-security.spec] INFO: START: SEC_01: Basic SQL injection in username
+[2026-12-05T12:00:58.201Z] [login-security.spec] INFO: START: SEC_02: SQL comment injection in username
+[2026-12-05T12:00:58.547Z] [login-security.spec] INFO: START: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T12:00:58.732Z] [login-security.spec] INFO: START: SEC_04: SQL command injection string in username
+[2026-12-05T12:01:13.656Z] [login-security.spec] INFO: PASSED: SEC_01: Basic SQL injection in username
+[2026-12-05T12:01:13.677Z] [login-security.spec] INFO: PASSED: SEC_02: SQL comment injection in username
+[2026-12-05T12:01:14.554Z] [login-security.spec] INFO: START: SEC_06: XSS injection in password
+[2026-12-05T12:01:14.555Z] [login-security.spec] INFO: START: SEC_05: XSS injection in username
+[2026-12-05T12:01:14.608Z] [login-security.spec] INFO: PASSED: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T12:01:14.761Z] [login-security.spec] INFO: PASSED: SEC_04: SQL command injection string in username
+[2026-12-05T12:01:15.578Z] [login-security.spec] INFO: START: SEC_07: Path traversal string in username
+[2026-12-05T12:01:15.684Z] [login-security.spec] INFO: START: SEC_08: Null character input in password
+[2026-12-05T12:01:30.353Z] [login-security.spec] INFO: PASSED: SEC_06: XSS injection in password
+[2026-12-05T12:01:30.565Z] [login-security.spec] INFO: PASSED: SEC_05: XSS injection in username
+[2026-12-05T12:01:31.257Z] [login-security.spec] INFO: START: SEC_09: Extremely long password
+[2026-12-05T12:01:31.532Z] [login-security.spec] INFO: PASSED: SEC_08: Null character input in password
+[2026-12-05T12:01:31.592Z] [login-security.spec] INFO: PASSED: SEC_07: Path traversal string in username
+[2026-12-05T12:01:47.367Z] [login-security.spec] INFO: PASSED: SEC_09: Extremely long password
+[2026-12-05T15:11:54.651Z] [login-security.spec] INFO: START: SEC_01: Basic SQL injection in username
+[2026-12-05T15:11:54.697Z] [login-security.spec] INFO: START: SEC_02: SQL comment injection in username
+[2026-12-05T15:11:54.716Z] [login-security.spec] INFO: START: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T15:11:54.737Z] [login-security.spec] INFO: START: SEC_04: SQL command injection string in username
+[2026-12-05T15:12:11.010Z] [login-security.spec] INFO: PASSED: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T15:12:11.011Z] [login-security.spec] INFO: PASSED: SEC_01: Basic SQL injection in username
+[2026-12-05T15:12:11.013Z] [login-security.spec] INFO: PASSED: SEC_04: SQL command injection string in username
+[2026-12-05T15:12:11.062Z] [login-security.spec] INFO: PASSED: SEC_02: SQL comment injection in username
+[2026-12-05T15:12:12.073Z] [login-security.spec] INFO: START: SEC_05: XSS injection in username
+[2026-12-05T15:12:12.072Z] [login-security.spec] INFO: START: SEC_06: XSS injection in password
+[2026-12-05T15:12:12.130Z] [login-security.spec] INFO: START: SEC_08: Null character input in password
+[2026-12-05T15:12:12.137Z] [login-security.spec] INFO: START: SEC_07: Path traversal string in username
+[2026-12-05T15:12:28.408Z] [login-security.spec] INFO: PASSED: SEC_06: XSS injection in password
+[2026-12-05T15:12:28.411Z] [login-security.spec] INFO: PASSED: SEC_07: Path traversal string in username
+[2026-12-05T15:12:28.442Z] [login-security.spec] INFO: PASSED: SEC_08: Null character input in password
+[2026-12-05T15:12:28.460Z] [login-security.spec] INFO: PASSED: SEC_05: XSS injection in username
+[2026-12-05T15:12:29.412Z] [login-security.spec] INFO: START: SEC_09: Extremely long password
+[2026-12-05T15:12:45.672Z] [login-security.spec] INFO: PASSED: SEC_09: Extremely long password

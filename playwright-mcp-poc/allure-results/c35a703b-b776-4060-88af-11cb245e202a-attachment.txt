@@ -1,0 +1,2 @@
+[2026-12-05T12:01:48.512Z] [login.spec] INFO: START: NEG_04: Locked out user login
+[2026-12-05T12:02:04.593Z] [login.spec] INFO: PASSED: NEG_04: Locked out user login

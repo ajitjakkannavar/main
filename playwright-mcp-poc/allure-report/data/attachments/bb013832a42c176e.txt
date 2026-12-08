@@ -1,0 +1,2 @@
+[2026-12-05T12:01:15.684Z] [login-security.spec] INFO: START: SEC_08: Null character input in password
+[2026-12-05T12:01:31.532Z] [login-security.spec] INFO: PASSED: SEC_08: Null character input in password

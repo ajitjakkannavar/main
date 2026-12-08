@@ -1,0 +1,2 @@
+[2026-12-05T12:01:15.578Z] [login-security.spec] INFO: START: SEC_07: Path traversal string in username
+[2026-12-05T12:01:31.592Z] [login-security.spec] INFO: PASSED: SEC_07: Path traversal string in username

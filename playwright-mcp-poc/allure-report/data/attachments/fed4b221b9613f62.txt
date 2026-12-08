@@ -1,0 +1,2 @@
+[2026-12-05T12:00:41.382Z] [login-boundary.spec] INFO: START: BND_02: Maximum length input (255 characters)
+[2026-12-05T12:00:57.540Z] [login-boundary.spec] INFO: PASSED: BND_02: Maximum length input (255 characters)

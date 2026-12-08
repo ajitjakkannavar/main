@@ -1,0 +1,2 @@
+[2026-12-05T12:00:58.547Z] [login-security.spec] INFO: START: SEC_03: Boolean-based SQL injection in username
+[2026-12-05T12:01:14.608Z] [login-security.spec] INFO: PASSED: SEC_03: Boolean-based SQL injection in username

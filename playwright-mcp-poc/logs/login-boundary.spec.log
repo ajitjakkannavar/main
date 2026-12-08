@@ -1,0 +1,40 @@
+[2026-12-05T11:49:24.164Z] [login-boundary.spec] INFO: START: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T11:49:24.164Z] [login-boundary.spec] INFO: START: BND_01: Minimum length input (1 character)
+[2026-12-05T11:49:24.164Z] [login-boundary.spec] INFO: START: BND_02: Maximum length input (255 characters)
+[2026-12-05T11:49:24.179Z] [login-boundary.spec] INFO: START: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:49:27.264Z] [login-boundary.spec] INFO: PASSED: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T11:49:27.269Z] [login-boundary.spec] INFO: PASSED: BND_02: Maximum length input (255 characters)
+[2026-12-05T11:49:27.293Z] [login-boundary.spec] INFO: PASSED: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:49:27.340Z] [login-boundary.spec] INFO: PASSED: BND_01: Minimum length input (1 character)
+[2026-12-05T11:49:48.259Z] [login-boundary.spec] INFO: START: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T11:49:48.259Z] [login-boundary.spec] INFO: START: BND_02: Maximum length input (255 characters)
+[2026-12-05T11:49:48.260Z] [login-boundary.spec] INFO: START: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:49:48.261Z] [login-boundary.spec] INFO: START: BND_01: Minimum length input (1 character)
+[2026-12-05T11:49:51.251Z] [login-boundary.spec] INFO: PASSED: BND_01: Minimum length input (1 character)
+[2026-12-05T11:49:51.253Z] [login-boundary.spec] INFO: PASSED: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:49:51.260Z] [login-boundary.spec] INFO: PASSED: BND_02: Maximum length input (255 characters)
+[2026-12-05T11:49:51.330Z] [login-boundary.spec] INFO: PASSED: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T11:52:33.426Z] [login-boundary.spec] INFO: START: BND_01: Minimum length input (1 character)
+[2026-12-05T11:52:33.434Z] [login-boundary.spec] INFO: START: BND_02: Maximum length input (255 characters)
+[2026-12-05T11:52:33.439Z] [login-boundary.spec] INFO: START: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:52:33.442Z] [login-boundary.spec] INFO: START: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T11:52:36.566Z] [login-boundary.spec] INFO: PASSED: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T11:52:36.566Z] [login-boundary.spec] INFO: PASSED: BND_01: Minimum length input (1 character)
+[2026-12-05T11:52:36.571Z] [login-boundary.spec] INFO: PASSED: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T11:52:36.570Z] [login-boundary.spec] INFO: PASSED: BND_02: Maximum length input (255 characters)
+[2026-12-05T12:00:41.378Z] [login-boundary.spec] INFO: START: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T12:00:41.382Z] [login-boundary.spec] INFO: START: BND_02: Maximum length input (255 characters)
+[2026-12-05T12:00:41.379Z] [login-boundary.spec] INFO: START: BND_01: Minimum length input (1 character)
+[2026-12-05T12:00:41.383Z] [login-boundary.spec] INFO: START: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T12:00:56.925Z] [login-boundary.spec] INFO: PASSED: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T12:00:57.188Z] [login-boundary.spec] INFO: PASSED: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T12:00:57.540Z] [login-boundary.spec] INFO: PASSED: BND_02: Maximum length input (255 characters)
+[2026-12-05T12:00:57.730Z] [login-boundary.spec] INFO: PASSED: BND_01: Minimum length input (1 character)
+[2026-12-05T15:11:36.880Z] [login-boundary.spec] INFO: START: BND_03: Beyond maximum length input (256 characters)
+[2026-12-05T15:11:36.882Z] [login-boundary.spec] INFO: START: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T15:11:36.885Z] [login-boundary.spec] INFO: START: BND_02: Maximum length input (255 characters)
+[2026-12-05T15:11:36.886Z] [login-boundary.spec] INFO: START: BND_01: Minimum length input (1 character)
+[2026-12-05T15:11:53.670Z] [login-boundary.spec] INFO: PASSED: BND_01: Minimum length input (1 character)
+[2026-12-05T15:11:53.670Z] [login-boundary.spec] INFO: PASSED: BND_04: Leading and trailing spaces in credentials
+[2026-12-05T15:11:53.720Z] [login-boundary.spec] INFO: PASSED: BND_02: Maximum length input (255 characters)
+[2026-12-05T15:11:53.721Z] [login-boundary.spec] INFO: PASSED: BND_03: Beyond maximum length input (256 characters)

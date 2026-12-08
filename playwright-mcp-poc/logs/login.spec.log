@@ -1,0 +1,50 @@
+[2026-12-05T11:49:34.136Z] [login.spec] INFO: START: POS_01: Valid login with correct credentials
+[2026-12-05T11:49:34.326Z] [login.spec] INFO: START: NEG_01: Invalid username and invalid password
+[2026-12-05T11:49:34.374Z] [login.spec] INFO: START: NEG_02: Empty username with valid password
+[2026-12-05T11:49:36.981Z] [login.spec] INFO: PASSED: POS_01: Valid login with correct credentials
+[2026-12-05T11:49:37.105Z] [login.spec] INFO: PASSED: NEG_01: Invalid username and invalid password
+[2026-12-05T11:49:37.268Z] [login.spec] INFO: PASSED: NEG_02: Empty username with valid password
+[2026-12-05T11:49:37.359Z] [login.spec] INFO: START: NEG_03: Valid username with empty password
+[2026-12-05T11:49:37.424Z] [login.spec] INFO: START: NEG_04: Locked out user login
+[2026-12-05T11:49:40.107Z] [login.spec] INFO: PASSED: NEG_03: Valid username with empty password
+[2026-12-05T11:49:40.141Z] [login.spec] INFO: PASSED: NEG_04: Locked out user login
+[2026-12-05T11:49:57.745Z] [login.spec] INFO: START: POS_01: Valid login with correct credentials
+[2026-12-05T11:49:57.867Z] [login.spec] INFO: START: NEG_01: Invalid username and invalid password
+[2026-12-05T11:49:57.959Z] [login.spec] INFO: START: NEG_02: Empty username with valid password
+[2026-12-05T11:50:01.871Z] [login.spec] INFO: PASSED: NEG_02: Empty username with valid password
+[2026-12-05T11:50:01.876Z] [login.spec] INFO: PASSED: POS_01: Valid login with correct credentials
+[2026-12-05T11:50:01.908Z] [login.spec] INFO: PASSED: NEG_01: Invalid username and invalid password
+[2026-12-05T11:50:02.230Z] [login.spec] INFO: START: NEG_03: Valid username with empty password
+[2026-12-05T11:50:02.230Z] [login.spec] INFO: START: NEG_04: Locked out user login
+[2026-12-05T11:50:05.128Z] [login.spec] INFO: PASSED: NEG_03: Valid username with empty password
+[2026-12-05T11:50:05.129Z] [login.spec] INFO: PASSED: NEG_04: Locked out user login
+[2026-12-05T11:52:43.114Z] [login.spec] INFO: START: POS_01: Valid login with correct credentials
+[2026-12-05T11:52:43.176Z] [login.spec] INFO: START: NEG_01: Invalid username and invalid password
+[2026-12-05T11:52:43.203Z] [login.spec] INFO: START: NEG_02: Empty username with valid password
+[2026-12-05T11:52:45.866Z] [login.spec] INFO: PASSED: NEG_02: Empty username with valid password
+[2026-12-05T11:52:45.974Z] [login.spec] INFO: PASSED: POS_01: Valid login with correct credentials
+[2026-12-05T11:52:46.038Z] [login.spec] INFO: PASSED: NEG_01: Invalid username and invalid password
+[2026-12-05T11:52:46.149Z] [login.spec] INFO: START: NEG_03: Valid username with empty password
+[2026-12-05T11:52:46.187Z] [login.spec] INFO: START: NEG_04: Locked out user login
+[2026-12-05T11:52:49.023Z] [login.spec] INFO: PASSED: NEG_03: Valid username with empty password
+[2026-12-05T11:52:49.128Z] [login.spec] INFO: PASSED: NEG_04: Locked out user login
+[2026-12-05T12:01:31.467Z] [login.spec] INFO: START: POS_01: Valid login with correct credentials
+[2026-12-05T12:01:32.495Z] [login.spec] INFO: START: NEG_01: Invalid username and invalid password
+[2026-12-05T12:01:32.533Z] [login.spec] INFO: START: NEG_02: Empty username with valid password
+[2026-12-05T12:01:47.602Z] [login.spec] INFO: PASSED: POS_01: Valid login with correct credentials
+[2026-12-05T12:01:48.094Z] [login.spec] INFO: PASSED: NEG_01: Invalid username and invalid password
+[2026-12-05T12:01:48.301Z] [login.spec] INFO: START: NEG_03: Valid username with empty password
+[2026-12-05T12:01:48.512Z] [login.spec] INFO: START: NEG_04: Locked out user login
+[2026-12-05T12:01:48.568Z] [login.spec] INFO: PASSED: NEG_02: Empty username with valid password
+[2026-12-05T12:02:04.389Z] [login.spec] INFO: PASSED: NEG_03: Valid username with empty password
+[2026-12-05T12:02:04.593Z] [login.spec] INFO: PASSED: NEG_04: Locked out user login
+[2026-12-05T15:12:29.415Z] [login.spec] INFO: START: POS_01: Valid login with correct credentials
+[2026-12-05T15:12:29.450Z] [login.spec] INFO: START: NEG_01: Invalid username and invalid password
+[2026-12-05T15:12:29.487Z] [login.spec] INFO: START: NEG_02: Empty username with valid password
+[2026-12-05T15:12:45.784Z] [login.spec] INFO: PASSED: POS_01: Valid login with correct credentials
+[2026-12-05T15:12:45.786Z] [login.spec] INFO: PASSED: NEG_02: Empty username with valid password
+[2026-12-05T15:12:45.790Z] [login.spec] INFO: PASSED: NEG_01: Invalid username and invalid password
+[2026-12-05T15:12:46.757Z] [login.spec] INFO: START: NEG_03: Valid username with empty password
+[2026-12-05T15:12:46.780Z] [login.spec] INFO: START: NEG_04: Locked out user login
+[2026-12-05T15:13:03.011Z] [login.spec] INFO: PASSED: NEG_03: Valid username with empty password
+[2026-12-05T15:13:03.045Z] [login.spec] INFO: PASSED: NEG_04: Locked out user login

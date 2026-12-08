@@ -1,0 +1,2 @@
+[2026-12-05T11:49:34.127Z] [login-security.spec] INFO: START: SEC_09: Extremely long password
+[2026-12-05T11:49:36.889Z] [login-security.spec] INFO: PASSED: SEC_09: Extremely long password
